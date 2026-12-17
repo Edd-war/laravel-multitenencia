@@ -1,5 +1,12 @@
 # Changelog & Upgrade Guide
 
+## [13.6.3] - 2026-12-16
+
+### Dependencias
+
+- Actualizadas las dependencias de Laravel e Illuminate a 13.48 y las herramientas de desarrollo compatibles.
+- Sincronizado `composer.lock` con las nuevas restricciones.
+
 ## [2.1.0] - 2026-06-11
 
 ### Added
